@@ -120,7 +120,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 2 | Single-Arm KB Snatch to Overhead Hold | Hinge + Pull |
 | 3 | KB Rotational Deadlift (Alternating) | Hinge + Core |
 | 4 | KB Floor Press | Push |
-| 5 | KB Alternating Gorilla Row | Pull |
+| 5 | KB Gorilla Row | Pull |
 | 6 | KB Half-Kneeling Windmill Press | Push + Hinge |
 | 7 | Lateral Swings | Hinge |
 | 8 | KB V-sit Press-out | Core + Push |
@@ -136,9 +136,9 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 1 | Kettlebell Swings | Hinge |
 | 2 | KB Thruster (Banded Squat and Press) | Knee + Push |
 | 3 | Single Leg Deadlift | Hinge |
-| 4 | Banded Bridge to Single Leg Extension | Hinge |
+| 4 | Glute Bridge March | Hinge + Core |
 | 5 | Crab Walk (KB Goblet Hold) | Carry |
-| 6 | Shoulder Lateral Rotation (Band) | Pull |
+| 6 | Shoulder Lateral Rotation | Pull |
 | 7 | Bent-Over Lateral Raise (Band) | Pull |
 | 8 | KB Dig Outs | Core + Pull |
 
@@ -186,7 +186,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | Single-Leg Glute Bridge | Hinge |
 | 2 | Front Rack Reverse Lunge | Knee |
-| 3 | Shoulder Lateral Rotation (Band) | Pull |
+| 3 | Shoulder Lateral Rotation | Pull |
 | 4 | Bent-Over KB Row (Alternating) | Pull |
 | 5 | Push-up | Push |
 | 6 | Hip Thrust (KB) | Hinge |
@@ -203,7 +203,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | KB Snatch (Alternating) | Hinge + Pull |
 | 2 | Single Leg Deadlift | Hinge |
-| 3 | KB Alternating Gorilla Row | Pull |
+| 3 | KB Gorilla Row | Pull |
 | 4 | KB Half-Kneeling Windmill Press | Push + Hinge |
 | 5 | Hip Thrust (KB) | Hinge |
 | 6 | Bent-Over Lateral Raise (Band) | Pull |
@@ -220,9 +220,9 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | KB Rotational Deadlift (Alternating) | Hinge + Core |
 | 2 | Double KB Front Rack Squat | Knee |
-| 3 | Shoulder Lateral Rotation (Band) | Pull |
+| 3 | Shoulder Lateral Rotation | Pull |
 | 4 | Feet-Elevated Push-Up | Push |
-| 5 | Banded Bridge to Single Leg Extension | Hinge |
+| 5 | Hip Thrust (KB) | Hinge |
 | 6 | Clamshells (Band) / KB Clamshell | Hinge |
 | 7 | Bear Crawl Side Steps | Carry |
 | 8 | Side Plank with Reach-Through | Core |
@@ -257,7 +257,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 3 | Bent-Over Lateral Raise (Band) | Pull |
 | 4 | Hand-Release Push-Up | Push |
 | 5 | Hip Thrust (KB) | Hinge |
-| 6 | Shoulder Lateral Rotation (Band) | Pull |
+| 6 | Shoulder Lateral Rotation | Pull |
 | 7 | Single-Arm Overhead Carry | Carry |
 | 8 | Side Bridge with Leg Raise (KB Overhead Hold) | Core + Hinge |
 
@@ -290,12 +290,12 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | Hip Thrust (KB) | Hinge |
 | 2 | Goblet Squat | Knee |
-| 3 | Shoulder Lateral Rotation (Band) | Pull |
+| 3 | Shoulder Lateral Rotation | Pull |
 | 4 | KB Push-Up & Pull-Through | Push + Core |
 | 5 | Single-Leg Glute Bridge | Hinge |
 | 6 | Monster Walks (Band) / KB Goblet Monster Walk | Knee |
 | 7 | Push-up | Push |
-| 8 | Banded Bridge to Single Leg Extension | Hinge |
+| 8 | Clamshells (Band) / KB Clamshell | Hinge |
 | 9 | Crab Walk (KB Goblet Hold) | Carry |
 | 10 | Dead Bug / KB Dead Bug | Core |
 
@@ -310,7 +310,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 1 | KB Snatch (Alternating) | Hinge + Pull |
 | 2 | Single Leg Deadlift | Hinge |
 | 3 | Front Rack Reverse Lunge | Knee |
-| 4 | KB Alternating Gorilla Row | Pull |
+| 4 | KB Gorilla Row | Pull |
 | 5 | Bent-Over Lateral Raise (Band) | Pull |
 | 6 | KB Half-Kneeling Windmill Press | Push + Hinge |
 | 7 | Hip Thrust (KB) | Hinge |
@@ -328,10 +328,10 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | KB Rotational Deadlift (Alternating) | Hinge + Core |
 | 2 | Assisted Pistol to Chair | Knee |
-| 3 | Shoulder Lateral Rotation (Band) | Pull |
+| 3 | Shoulder Lateral Rotation | Pull |
 | 4 | Deadlift & Chin Pull | Hinge + Pull |
 | 5 | Feet-Elevated Push-Up | Push |
-| 6 | Banded Bridge to Single Leg Extension | Hinge |
+| 6 | Clamshells (Band) / KB Clamshell | Hinge |
 | 7 | Single-Leg Glute Bridge | Hinge |
 | 8 | KB Dig Outs | Core + Pull |
 | 9 | Bear Crawl Side Steps | Carry |
@@ -366,11 +366,11 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | KB High Pull (Alternating) | Hinge + Pull |
 | 2 | Pistol Squat | Knee |
-| 3 | Shoulder Lateral Rotation (Band) | Pull |
+| 3 | Shoulder Lateral Rotation | Pull |
 | 4 | Hand-Release Push-Up | Push |
 | 5 | Hip Thrust (KB) | Hinge |
 | 6 | KB Rotational Deadlift (Alternating) | Hinge + Core |
-| 7 | Banded Bridge to Single Leg Extension | Hinge |
+| 7 | Single-Leg Glute Bridge | Hinge |
 | 8 | KB Dig Out with Halo | Core + Pull |
 | 9 | Bear Crawl Side Steps | Carry |
 | 10 | Side Bridge with Leg Raise (KB Overhead Hold) | Core + Hinge |

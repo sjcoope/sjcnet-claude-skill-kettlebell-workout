@@ -3,7 +3,14 @@
     "allow": [
       "Bash(head:*)",
       "Bash(python3:*)",
-      "Bash(chmod +x:*)"
+      "Bash(chmod +x:*)",
+      "WebSearch",
+      "WebFetch(domain:www.cavemantraining.com)",
+      "WebFetch(domain:barbend.com)",
+      "WebFetch(domain:backmusclesolutions.com)",
+      "WebFetch(domain:powerliftingtechnique.com)",
+      "WebFetch(domain:kettlebellsworkouts.com)",
+      "WebFetch(domain:www.dmoose.com)"
     ]
   }
 }
