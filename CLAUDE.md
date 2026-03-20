@@ -8,11 +8,7 @@
 
 ## Keeping Things in Sync
 
-**When `skill/SKILL.md` changes** (rules, output format, training focuses, difficulty guide, pillar logic):
-→ Update the instructions block in `CLAUDE_PROJECT_SETUP.md` to match
-
-**When `skill/exercises.md` or `skill/workouts.md` change:**
-→ No update to `CLAUDE_PROJECT_SETUP.md` needed — user re-uploads those files to the Claude.ai project manually
+**`SKILL.md` is the single source of truth** — `CLAUDE_PROJECT_SETUP.md` just describes how to adapt it for Claude.ai (3 small substitutions). No instructions are duplicated, so there's nothing to sync between them.
 
 ## Symlink
 The install creates a symlink: `~/.claude/skills/kettlebell` → `skill/`

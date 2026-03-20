@@ -82,6 +82,17 @@ Every full-body workout should cover all six pillars. Specialized workouts (SP1,
 ### 9. Always Include Full Exercise Instructions
 **Every workout output must include the full instruction text for every exercise.** Copy it verbatim from the `## Exercise Instructions` section of the Exercise Library above — do not summarise, paraphrase, or skip any exercise. This applies to `/kettlebell create`, `/kettlebell bulk`, and `/kettlebell view`. Omitting instructions is not acceptable.
 
+### 10. Exercise Order Within Workouts
+Always sequence exercises from largest to smallest muscle groups:
+1. **Legs/Hinge first** — Hinge and Knee exercises (KB Swing, deadlifts, squats, lunges, glute bridges)
+2. **Back/Pull second** — Pull exercises (rows, gorilla rows, lateral raises)
+3. **Chest/Push third** — Push exercises (floor press, push-ups)
+4. **Carry fourth** — Carry/locomotion exercises
+5. **Arms fifth** — Isolation Pull/Push exercises (curls, tricep work)
+6. **Core last** — Core exercises (dead bug, bird dog, plank drag)
+
+Compound exercises that span multiple pillars (e.g. KB Clean to Front Squat to Press = Hinge + Knee + Push) follow the order of their primary pillar.
+
 ---
 
 ## Creating Workouts
