@@ -14,7 +14,6 @@ Columns: Exercise | Primary (movement category) | Secondary (movement category) 
 | Bear Crawl | Carry | Core | Core | Shoulders & Arms |
 | Bear Crawl Side Steps | Carry | Core | Core | Shoulders & Hips |
 | Crab Walk (KB Goblet Hold) | Carry | Core | Glutes & Hips | Shoulders & Core |
-| Single-Arm Overhead Carry | Carry | Core | Shoulders | Core & Grip |
 
 ## Core
 
@@ -36,7 +35,7 @@ Columns: Exercise | Primary (movement category) | Secondary (movement category) 
 | Pivot Swings | Core | Hinge | Obliques & Core | Glutes & Hamstrings |
 | Plank Shoulder Tap | Core | — | Core | Shoulders |
 | Russian Twist | Core | — | Obliques & Core | Hip Flexors |
-| Side Bridge with Leg Raise (KB Overhead Hold) | Core | Hinge | Obliques & Hips | Glutes & Shoulders |
+| Side Bridge with Leg Raise | Core | Hinge | Obliques & Hips | Glutes & Hips |
 | Side Plank with Reach-Through | Core | — | Obliques & Core | Shoulders |
 | Sit Throughs | Core | — | Core & Obliques | Shoulders & Hips |
 | Standing Wood Chop | Core | — | Obliques & Core | Shoulders & Hips |
@@ -47,7 +46,7 @@ Columns: Exercise | Primary (movement category) | Secondary (movement category) 
 
 | Exercise | Primary | Secondary | Primary Muscles | Secondary Muscles |
 |----------|---------|-----------|-----------------|-------------------|
-| Clamshells (Band) / KB Clamshell | Hinge | — | Glutes (Medius) | Hips |
+| Clamshells / KB Clamshell | Hinge | — | Glutes (Medius) | Hips |
 | Deadlift & Chin Pull | Hinge | Pull | Glutes & Hamstrings | Upper Back & Shoulders |
 | Glute Bridge | Hinge | — | Glutes | Hamstrings & Core |
 | Glute Bridge March | Hinge | Core | Glutes | Hamstrings & Core |
@@ -67,7 +66,6 @@ Columns: Exercise | Primary (movement category) | Secondary (movement category) 
 
 | Exercise | Primary | Secondary | Primary Muscles | Secondary Muscles |
 |----------|---------|-----------|-----------------|-------------------|
-| Alternating KB Reverse Lunge / Halo to Hip | Knee | Core | Quads & Glutes | Shoulders & Core |
 | Alternating Reverse Lunge + Reach | Knee | Core | Quads & Glutes | Core & Shoulders |
 | Alternating Sprinter Lunge | Knee | — | Quads & Glutes | Hip Flexors & Core |
 | Assisted Pistol to Chair | Knee | — | Quads & Glutes | Hips & Core |
@@ -76,9 +74,9 @@ Columns: Exercise | Primary (movement category) | Secondary (movement category) 
 | Front Rack Reverse Lunge | Knee | — | Quads & Glutes | Core & Hips |
 | Goblet Squat | Knee | — | Quads & Glutes | Core |
 | KB Lunge & Around the World | Knee | Core | Quads & Glutes | Core & Obliques |
-| KB Thruster (Banded Squat and Press) | Knee | Push | Quads & Glutes | Shoulders & Triceps |
+| KB Thruster | Knee | Push | Quads & Glutes | Shoulders & Triceps |
+| Lateral Lunge | Knee | — | Quads & Adductors | Glutes & Hips |
 | Lateral Squat Walk + Squat | Knee | — | Quads & Glutes | Hips (Adductors) |
-| Monster Walks (Band) / KB Goblet Monster Walk | Knee | Hinge | Glutes (Medius) | Hips & Quads |
 | Pistol Squat | Knee | — | Quads & Glutes | Hips & Core |
 | Tempo Air Squat | Knee | — | Quads & Glutes | Core |
 
@@ -87,8 +85,7 @@ Columns: Exercise | Primary (movement category) | Secondary (movement category) 
 | Exercise | Primary | Secondary | Primary Muscles | Secondary Muscles |
 |----------|---------|-----------|-----------------|-------------------|
 | Bent-Over KB Row (Alternating) | Pull | Hinge | Upper Back | Biceps & Core |
-| Bent-Over Lateral Raise (Band) | Pull | Hinge | Rear Delts & Upper Back | Shoulders |
-| Bicep to Tricep Curl | Pull | Push | Biceps & Triceps | Shoulders |
+| Bent-Over Lateral Raise | Pull | Hinge | Rear Delts & Upper Back | Shoulders |
 | KB Gorilla Row | Pull | Hinge | Upper Back | Biceps & Core |
 | Shoulder Lateral Rotation | Pull | — | Rotator Cuff | Shoulders |
 | Squatted Curls | Pull | Knee | Biceps & Quads | Glutes & Core |
@@ -97,7 +94,7 @@ Columns: Exercise | Primary (movement category) | Secondary (movement category) 
 
 | Exercise | Primary | Secondary | Primary Muscles | Secondary Muscles |
 |----------|---------|-----------|-----------------|-------------------|
-| Bottoms Up Kettlebell Press | Push | Core | Shoulders & Triceps | Grip & Core |
+| Bicep to Tricep Curl | Push | Core | Biceps & Triceps | Core |
 | Burpee (Controlled) | Push | Knee | Chest & Quads | Shoulders & Core |
 | Feet-Elevated Push-Up | Push | — | Chest & Shoulders | Triceps & Core |
 | Hand-Release Push-Up | Push | — | Chest & Shoulders | Triceps & Core |
@@ -120,8 +117,6 @@ Set up in a low bear position with hands under shoulders and knees hovering just
 ### Crab Walk (KB Goblet Hold)
 Sit on the floor with knees bent, feet flat, and hold a KB at your chest in a goblet grip. Lift hips off the floor into a reverse tabletop position. Walk sideways by moving one hand and the opposite foot simultaneously, then follow with the other hand and foot. Keep hips high and core braced throughout. Travel a set distance then reverse.
 
-### Single-Arm Overhead Carry
-Hold a kettlebell overhead in one hand with the arm fully locked out and shoulder packed. Walk forward with slow, controlled steps, keeping the KB stable directly over your shoulder. Maintain a tall posture, braced core, and avoid leaning to either side. Walk for a set distance or time, then switch arms.
 
 ### Bicycle
 Lie on your back with hands lightly behind your head and legs off the floor. Bring one knee toward your chest while rotating your opposite elbow to meet it, simultaneously extending the other leg out straight. Alternate sides in a smooth pedalling motion. Keep your lower back pressed into the floor and avoid pulling on your neck.
@@ -171,8 +166,8 @@ Stand with feet slightly wider than shoulder-width apart, holding a kettlebell w
 ### Walk-out to High Plank
 Stand tall with feet hip-width apart. Hinge at the hips to place your hands on the floor near your feet, then walk your hands forward until you reach a high plank position with shoulders over wrists and body in a straight line. Hold briefly, then walk your hands back toward your feet and stand up to complete the rep.
 
-### Side Bridge with Leg Raise (KB Overhead Hold)
-Lie on your side and prop yourself up on your forearm or extended arm. Lift your hips off the floor into a side plank, keeping your body in a straight line from head to feet. Hold a light KB in the top hand and extend that arm straight toward the ceiling. From this position, raise your top leg into hip abduction, then lower with control. Keep the KB stable and hips level throughout.
+### Side Bridge with Leg Raise
+Lie on your side and prop yourself up on your forearm or extended arm. Lift your hips off the floor into a side plank, keeping your body in a straight line from head to feet. Extend your top arm toward the ceiling or rest it on your side. From this position, raise your top leg into hip abduction, then lower with control. Keep hips level throughout.
 
 ### KB Dig Out with Halo
 Start in a high plank with a kettlebell beside one hand. Reach across with the opposite hand, drag the KB underneath your body to the other side (dig out), then immediately circle the bell around your head in a halo before placing it back on the floor. Reset to plank position and repeat from the other side. Keep hips level and core braced throughout.
@@ -189,7 +184,7 @@ Sit on the floor holding a kettlebell at your chest. Lean back slightly and lift
 ### Walk-out to Shoulder Tap
 Stand tall with feet hip-width apart. Hinge at the hips to place your hands on the floor, then walk your hands out into a high plank with shoulders over wrists. Once stable, tap one shoulder with the opposite hand without letting your hips rock, then tap the other shoulder. Walk your hands back toward your feet and stand up to complete the rep.
 
-### Clamshells (Band) / KB Clamshell
+### Clamshells / KB Clamshell
 Lie on your side with hips stacked, knees bent to about 45° and a resistance band looped just above your knees (or a light KB resting on the top thigh). Keeping your feet together, rotate your top knee upward as far as you can without rolling your pelvis back. Pause at the top, then lower with control. Complete all reps on one side before switching.
 
 ### Glute Bridge
@@ -234,8 +229,6 @@ Place the kettlebell between your feet and hinge at the hips to grip it with one
 ### Single-Arm KB Snatch to Overhead Hold
 Snatch kettlebell overhead, pause briefly in lockout, then lower under control.
 
-### Alternating KB Reverse Lunge / Halo to Hip
-Hold a kettlebell by the horns at chest height. Step one foot back into a reverse lunge, lowering the back knee toward the floor while keeping the front knee stacked over the ankle. As you drive through the front foot to stand, circle the kettlebell around your head in a halo, then bring it down past your hip and back to chest height. Alternate legs each rep, performing a halo between every lunge.
 
 ### Alternating Reverse Lunge + Reach
 Stand tall with feet hip-width apart. Step one leg back into a reverse lunge, lowering your back knee toward the floor while keeping the front knee over the ankle. At the bottom, reach both arms overhead or slightly forward to engage the core, then return to standing and repeat on the other leg.
@@ -258,11 +251,11 @@ Hold kettlebell in front rack. Step back into a reverse lunge, lower under contr
 ### Goblet Squat
 Hold kettlebell at chest with elbows down. Sit hips back and down into a squat, keeping chest tall and knees tracking over toes. Drive through heels to stand.
 
+### Lateral Lunge
+Stand with feet hip-width apart. Take a wide step directly to one side and shift your weight over that foot, bending the knee and pushing your hips back while keeping the opposite leg straight and heel grounded. Keep your chest tall and core braced. Drive through the bent leg to return to standing. Alternate sides each rep. Hold a kettlebell in a goblet position at chest height as a counterbalance if desired.
+
 ### Lateral Squat Walk + Squat
 Stand with feet hip-width apart in a shallow squat, chest up and core braced. Take a small step to the side with one foot, then follow with the other foot to maintain the stance width, staying low as you walk. After a few lateral steps, perform a deeper squat, then continue walking in the opposite direction.
-
-### Monster Walks (Band) / KB Goblet Monster Walk
-Place a resistance band around your ankles or just above your knees and hold a KB at chest height in a goblet grip. Stand with feet shoulder-width apart in a slight squat. Step diagonally forward with one foot, then follow with the other, maintaining band tension throughout. Walk forward for a set distance then reverse.
 
 ### Pistol Squat
 Stand on one leg with the other foot off the ground. Sit your hips back and bend the standing knee to lower into a deep single-leg squat, keeping your chest tall and the raised leg extended in front of you. Drive through the standing heel to return to standing. Use a chair or doorframe for balance assistance if needed. Switch sides.
@@ -273,13 +266,13 @@ Stand with feet about shoulder-width apart, toes slightly turned out. Brace your
 ### KB Lunge & Around the World
 Hold a kettlebell by the handle at hip height. Step one foot back into a reverse lunge, lowering under control. As you drive through the front foot to stand, swing the kettlebell around your body at waist level, passing it hand to hand behind your back and returning to the front. Step into the next lunge on the opposite leg and circle the bell in the other direction.
 
-### KB Thruster (Banded Squat and Press)
+### KB Thruster
 Loop a resistance band under your feet and hold the KB in a goblet or front rack position. Squat to parallel, keeping chest tall and knees tracking over toes. Drive through your heels to stand and, in one fluid movement, use the hip drive to press the KB overhead. Lower the bell back to start as you descend into the next rep.
 
 ### Bent-Over KB Row (Alternating)
 Hinge at the hips with a flat back, holding the kettlebell in one hand. Pull the bell toward your hip while keeping your elbow close to your body and shoulders square. Lower under control and alternate sides each rep or set.
 
-### Bent-Over Lateral Raise (Band)
+### Bent-Over Lateral Raise
 Stand on the resistance band, holding an end in each hand. Hinge forward at the hips to about 45°, maintaining a flat back and soft knees. With a slight bend in the elbows, raise both arms out to the sides until level with your shoulders, squeezing the shoulder blades together at the top. Lower with control.
 
 ### KB Gorilla Row
@@ -290,9 +283,6 @@ Stand tall, holding a resistance band with elbows bent to 90° and tucked close 
 
 ### Squatted Curls
 Stand holding a kettlebell at your sides with arms straight and palms facing forward. Push your hips back and descend into a squat until thighs are roughly parallel to the floor. At the bottom of the squat, perform a bicep curl, bringing the weight to shoulder height. Lower the weight back down, then drive through your heels to stand. Keep your chest tall and core braced throughout.
-
-### Bottoms Up Kettlebell Press
-Hold a kettlebell by the handle upside down (bottom facing the ceiling) in one hand at shoulder height. Press the bell overhead while keeping your wrist neutral and squeezing the handle hard to maintain balance. Lower under control back to shoulder height. Complete all reps on one side before switching.
 
 ### Feet-Elevated Push-Up
 Place feet on a chair or step and hands under shoulders. Lower chest toward floor with a controlled eccentric, keeping body in a straight line. Press up strongly while maintaining core and glute tension.

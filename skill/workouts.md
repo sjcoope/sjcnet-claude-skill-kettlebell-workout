@@ -17,7 +17,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 5 | Bear Crawl Forward & Back | Carry |
 | 6 | Dead Bug / KB Dead Bug | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ### Side B
 | # | Exercise | Pillar |
@@ -29,7 +29,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 5 | Feet-Elevated Push-Up | Push |
 | 6 | Plank Shoulder Tap | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ❌ Knee ✅ Carry ❌ Core ✅ | Gaps: No hinge, carry
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ❌ Knee ✅ Core ✅ | Gap: No hinge
 
 ---
 
@@ -47,7 +47,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 7 | Bear Crawl Side Steps | Carry |
 | 8 | Walk-out to Shoulder Tap | Core + Push |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ### Side B
 | # | Exercise | Pillar |
@@ -61,7 +61,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 7 | Dead Bug | Core |
 | 8 | Plank Shoulder Tap | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -71,12 +71,12 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | KB Swing | Hinge |
 | 2 | Goblet Squat | Knee |
-| 3 | Alternating KB Reverse Lunge / Halo to Hip | Knee |
+| 3 | Front Rack Reverse Lunge | Knee |
 | 4 | Bent-Over KB Row (Alternating) | Pull |
 | 5 | Push-up | Push |
 | 6 | KB Plank Drag | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ❌ Core ✅ | Gap: No carry
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -91,7 +91,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 5 | KB Sit-up & Press | Core + Push |
 | 6 | Standing Wood Chop | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ❌ Core ✅ | Gap: No carry
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -108,7 +108,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 7 | KB Floor Press | Push |
 | 8 | KB Halo Down to Hip | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ❌ Core ✅ | Gap: No carry
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -125,7 +125,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 7 | KB Floor Press | Push |
 | 8 | KB V-sit Press-out | Core + Push |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ❌ Core ✅ | Gap: No carry
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -136,30 +136,29 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 1 | Kettlebell Swings | Hinge |
 | 2 | Single Leg Deadlift | Hinge |
 | 3 | Glute Bridge March | Hinge + Core |
-| 4 | KB Thruster (Banded Squat and Press) | Knee + Push |
+| 4 | KB Thruster | Knee + Push |
 | 5 | Shoulder Lateral Rotation | Pull |
-| 6 | Bent-Over Lateral Raise (Band) | Pull |
+| 6 | Bent-Over Lateral Raise | Pull |
 | 7 | Crab Walk (KB Goblet Hold) | Carry |
 | 8 | KB Dig Outs | Core + Pull |
 
-**Pillar coverage:** Push ✅ Pull ❌ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Gap: No pull
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
-## SP2 — Special: Hip & Glute Stability | Difficulty: not rated | 8×4 (single side)
+## SP2 — Special: Hip & Glute Stability | Difficulty: not rated | 7×4 (single side)
 
 | # | Exercise | Pillar |
 |---|----------|--------|
-| 1 | Clamshells (Band) / KB Clamshell | Hinge |
+| 1 | Clamshells / KB Clamshell | Hinge |
 | 2 | Hip Thrust (KB) | Hinge |
-| 3 | Monster Walks (Band) / KB Goblet Monster Walk | Knee |
+| 3 | Cossack Squats | Knee |
 | 4 | Bird Dog / KB Bird Dog | Core |
 | 5 | Dead Bug / KB Dead Bug | Core |
 | 6 | 90/90 Hip Rotations / KB Counterbalance | — |
-| 7 | Side Bridge with Leg Raise (KB Overhead Hold) | Core + Hinge |
-| 8 | Pallof Press (Band) / KB Halo | Core |
+| 7 | Side Bridge with Leg Raise | Core + Hinge |
 
-**Pillar coverage:** Push ❌ Pull ❌ Hinge ✅ Knee ~ Carry ❌ Core ✅ | Specialized — push/pull/carry absent by design
+**Pillar coverage:** Push ❌ Pull ❌ Hinge ✅ Knee ✅ Core ✅ | Specialized — push/pull absent by design
 
 ---
 
@@ -169,14 +168,14 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | KB Swing | Hinge |
 | 2 | Single Leg Deadlift | Hinge |
-| 3 | Clamshells (Band) / KB Clamshell | Hinge |
+| 3 | Clamshells / KB Clamshell | Hinge |
 | 4 | Goblet Squat | Knee |
-| 5 | Bent-Over Lateral Raise (Band) | Pull |
+| 5 | Bent-Over Lateral Raise | Pull |
 | 6 | KB Floor Press | Push |
 | 7 | Bear Crawl Side Steps | Carry |
 | 8 | Dead Bug / KB Dead Bug | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -193,7 +192,7 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 7 | Crab Walk (KB Goblet Hold) | Carry |
 | 8 | KB Plank Drag | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -205,12 +204,12 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 2 | Single Leg Deadlift | Hinge |
 | 3 | Hip Thrust (KB) | Hinge |
 | 4 | KB Gorilla Row | Pull |
-| 5 | Bent-Over Lateral Raise (Band) | Pull |
+| 5 | Bent-Over Lateral Raise | Pull |
 | 6 | KB Half-Kneeling Windmill Press | Push + Hinge |
-| 7 | Single-Arm Overhead Carry | Carry |
+| 7 | Cossack Squats | Knee |
 | 8 | KB Dig Outs | Core + Pull |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ❌ Carry ✅ Core ✅ | Gap: No knee
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -220,14 +219,14 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | KB Rotational Deadlift (Alternating) | Hinge + Core |
 | 2 | Hip Thrust (KB) | Hinge |
-| 3 | Clamshells (Band) / KB Clamshell | Hinge |
+| 3 | Clamshells / KB Clamshell | Hinge |
 | 4 | Double KB Front Rack Squat | Knee |
 | 5 | Shoulder Lateral Rotation | Pull |
 | 6 | Feet-Elevated Push-Up | Push |
 | 7 | Bear Crawl Side Steps | Carry |
 | 8 | Side Plank with Reach-Through | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -240,11 +239,11 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 3 | Lateral Swings | Hinge |
 | 4 | Single-Leg Glute Bridge | Hinge |
 | 5 | KB Gorilla Row | Pull |
-| 6 | Bottoms Up Kettlebell Press | Push |
+| 6 | Cossack Squats | Knee |
 | 7 | Crab Walk (KB Goblet Hold) | Carry |
 | 8 | Standing Wood Chop | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -256,12 +255,12 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 2 | Hip Thrust (KB) | Hinge |
 | 3 | Pistol Squat | Knee |
 | 4 | Shoulder Lateral Rotation | Pull |
-| 5 | Bent-Over Lateral Raise (Band) | Pull |
+| 5 | Bent-Over Lateral Raise | Pull |
 | 6 | Hand-Release Push-Up | Push |
-| 7 | Single-Arm Overhead Carry | Carry |
-| 8 | Side Bridge with Leg Raise (KB Overhead Hold) | Core + Hinge |
+| 7 | Russian Twist | Core |
+| 8 | Side Bridge with Leg Raise | Core + Hinge |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -272,15 +271,15 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 1 | KB Swing | Hinge |
 | 2 | Single Leg Deadlift | Hinge |
 | 3 | Glute Bridge March | Hinge |
-| 4 | Clamshells (Band) / KB Clamshell | Hinge |
-| 5 | Alternating KB Reverse Lunge / Halo to Hip | Knee |
+| 4 | Clamshells / KB Clamshell | Hinge |
+| 5 | Lateral Lunge | Knee |
 | 6 | Bent-Over KB Row (Alternating) | Pull |
-| 7 | Bent-Over Lateral Raise (Band) | Pull |
+| 7 | Bent-Over Lateral Raise | Pull |
 | 8 | KB Floor Press | Push |
 | 9 | Bear Crawl Side Steps | Carry |
 | 10 | Bird Dog / KB Bird Dog | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -290,16 +289,16 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | Hip Thrust (KB) | Hinge |
 | 2 | Single-Leg Glute Bridge | Hinge |
-| 3 | Clamshells (Band) / KB Clamshell | Hinge |
+| 3 | Clamshells / KB Clamshell | Hinge |
 | 4 | Goblet Squat | Knee |
-| 5 | Monster Walks (Band) / KB Goblet Monster Walk | Knee |
+| 5 | Lateral Lunge | Knee |
 | 6 | Shoulder Lateral Rotation | Pull |
 | 7 | KB Push-Up & Pull-Through | Push + Core |
 | 8 | Push-up | Push |
 | 9 | Crab Walk (KB Goblet Hold) | Carry |
 | 10 | Dead Bug / KB Dead Bug | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -310,15 +309,15 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 1 | KB Snatch (Alternating) | Hinge + Pull |
 | 2 | Single Leg Deadlift | Hinge |
 | 3 | Hip Thrust (KB) | Hinge |
-| 4 | Clamshells (Band) / KB Clamshell | Hinge |
+| 4 | Clamshells / KB Clamshell | Hinge |
 | 5 | Front Rack Reverse Lunge | Knee |
 | 6 | KB Gorilla Row | Pull |
-| 7 | Bent-Over Lateral Raise (Band) | Pull |
+| 7 | Bent-Over Lateral Raise | Pull |
 | 8 | KB Half-Kneeling Windmill Press | Push + Hinge |
-| 9 | Single-Arm Overhead Carry | Carry |
+| 9 | KB Sit-up & Press | Core + Push |
 | 10 | Russian Twist | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -328,16 +327,16 @@ Each workout has Side A (left) and Side B (right), or a single side.
 |---|----------|--------|
 | 1 | KB Rotational Deadlift (Alternating) | Hinge + Core |
 | 2 | Deadlift & Chin Pull | Hinge + Pull |
-| 3 | Clamshells (Band) / KB Clamshell | Hinge |
+| 3 | Clamshells / KB Clamshell | Hinge |
 | 4 | Single-Leg Glute Bridge | Hinge |
 | 5 | Assisted Pistol to Chair | Knee |
 | 6 | Shoulder Lateral Rotation | Pull |
 | 7 | Feet-Elevated Push-Up | Push |
 | 8 | Bear Crawl Side Steps | Carry |
 | 9 | KB Dig Outs | Core + Pull |
-| 10 | Side Bridge with Leg Raise (KB Overhead Hold) | Core + Hinge |
+| 10 | Side Bridge with Leg Raise | Core + Hinge |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -349,14 +348,14 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 2 | Single-Arm KB Snatch to Overhead Hold | Hinge + Pull |
 | 3 | Lateral Swings | Hinge |
 | 4 | Single Leg Deadlift | Hinge |
-| 5 | Clamshells (Band) / KB Clamshell | Hinge |
+| 5 | Clamshells / KB Clamshell | Hinge |
 | 6 | KB Gorilla Row | Pull |
-| 7 | Bent-Over Lateral Raise (Band) | Pull |
-| 8 | Bottoms Up Kettlebell Press | Push |
-| 9 | Single-Arm Overhead Carry | Carry |
+| 7 | Bent-Over Lateral Raise | Pull |
+| 8 | KB Floor Press | Push |
+| 9 | Lateral Lunge | Knee |
 | 10 | (exercise 10 — see spreadsheet) | Core |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
 
 ---
 
@@ -373,6 +372,6 @@ Each workout has Side A (left) and Side B (right), or a single side.
 | 7 | Hand-Release Push-Up | Push |
 | 8 | Bear Crawl Side Steps | Carry |
 | 9 | KB Dig Out with Halo | Core + Pull |
-| 10 | Side Bridge with Leg Raise (KB Overhead Hold) | Core + Hinge |
+| 10 | Side Bridge with Leg Raise | Core + Hinge |
 
-**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Carry ✅ Core ✅ | Full coverage
+**Pillar coverage:** Push ✅ Pull ✅ Hinge ✅ Knee ✅ Core ✅ | Full coverage
